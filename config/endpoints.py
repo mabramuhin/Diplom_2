@@ -1,0 +1,7 @@
+BASE_URL = "https://stellarburgers.education-services.ru/api"
+AUTH_PATH = "/auth"
+REGISTER_PATH = f"{AUTH_PATH}/register"
+LOGIN_PATH = f"{AUTH_PATH}/login"
+USER_PATH = f"{AUTH_PATH}/user"
+ORDERS_PATH = "/orders"
+INGREDIENTS_PATH = "/ingredients"
